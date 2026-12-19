@@ -100,7 +100,7 @@
           <div class="product-info">
             <p class="product-name">{{ p.name }}</p>
             <p class="product-price">NT$ {{ p.price | number:'1.0-0' }}</p>
-            <button class="add-cart-btn" type="button" (click)="addToCart(p)" [attr.aria-label]="'加入購物車：' + p.name">＋ 加入購物車</button>
+            <button class="add-cart-btn" type="button" (click)="addToCart(p); openCart(cartDialog)" [attr.aria-label]="'加入購物車：' + p.name">＋ 加入購物車</button>
           </div>
         </div>
       </div>
